@@ -1,0 +1,43 @@
+title: "Balaji's Weblog"
+description: "Long-form writing on software, books, games, and life by Balaji Damodaran."
+url: "https://blogs.balaji.dev"
+baseurl: ""
+author: Balaji Damodaran
+email: damodaran.balaji@gmail.com
+
+permalink: /:title
+paginate: 15
+paginate_path: "/page/:num/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-paginate
+  - jekyll-target-blank
+  - jekyll-archives
+
+jekyll-archives:
+  enabled:
+    - tags
+  layout: archive
+  permalinks:
+    tag: "/tags/:name/"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - ".jekyll-cache"
+  - ".pages.yml"
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "README.md"
